@@ -45,3 +45,8 @@ site/.vercel/
 site/.netlify/
 site/.env
 site/.env.*
+
+# Environment variables (never commit secrets)
+.env
+.env.*
+!.env.example
